@@ -1,0 +1,15 @@
+node_modules
+dist
+*.tsbuildinfo
+android/app/build
+android/build
+android/.gradle
+
+# Chaves de assinatura, senhas e APKs gerados — NUNCA versionar
+keystore/
+android/keystore.properties
+android/local.properties
+*.jks
+*.keystore
+*.apk
+.gradle/

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">LuVitta</string>
+    <string name="title_activity_main">LuVitta</string>
+    <string name="package_name">com.heitor.luvitta</string>
+    <string name="custom_url_scheme">com.heitor.luvitta</string>
+</resources>
